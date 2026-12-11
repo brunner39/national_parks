@@ -1,0 +1,2499 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20262.26.0819.2015                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='f7e5b9f6a10835f3e492340c97d79ea55f932ba13eff0b901bf382ac63f610e4' _.fcp.WorkbookFingerprinting.true...creator-author-id='f7e5b9f6a10835f3e492340c97d79ea55f932ba13eff0b901bf382ac63f610e4' _.fcp.WorkbookFingerprinting.true...creator-license-type='free' _.fcp.WorkbookFingerprinting.true...creator-machine-id='5a4d963a6ec8f0f9c92d4675cd2e2196805d9630932f6c8e6099f554a0cbb83e' _.fcp.WorkbookFingerprinting.true...license-type='free' _.fcp.WorkbookFingerprinting.true...machine-id='5a4d963a6ec8f0f9c92d4675cd2e2196805d9630932f6c8e6099f554a0cbb83e' original-version='18.1' source-build='2026.2.2 (20262.26.0819.2015)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MapboxVectorStylesAndLayers />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <ParameterAction />
+    <ParameterActionClearSelection />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <SpatialFileLayer />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='nps_cleaned_python.csv+ (Multiple Connections)' inline='true' name='federated.0vr954f0133ua61el8u241p1gs14' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='nps_cleaned_python' name='textscan.1pc84wp1ksp1b518mz4td0ajm19w'>
+            <connection class='textscan' directory='C:/Users/Patrick Brunner/NSS/national_parks' filename='nps_cleaned_python.csv' password='' server='' />
+          </named-connection>
+          <named-connection caption='Administrative_Boundaries_of_National_Park_System_Units.gdb' name='ogrdirect.1isgxb20hzk8bq1fcwp8c1loo46m'>
+            <connection class='ogrdirect' directory='C:/Users/Patrick Brunner/NSS/national_parks/data' filename='Administrative_Boundaries_of_National_Park_System_Units.gdb.zip' password='' server='' tablename='' />
+          </named-connection>
+          <named-connection caption='nps_cleaned_python (2)' name='textscan.0dblo7q14z3qpe1em84zs157abcr'>
+            <connection class='textscan' directory='C:/Users/Patrick Brunner/NSS/national_parks' filename='nps_cleaned_python.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation type='collection'>
+          <relation connection='textscan.1pc84wp1ksp1b518mz4td0ajm19w' name='nps_cleaned_python.csv' table='[nps_cleaned_python#csv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+              <column datatype='integer' name='F1' ordinal='0' />
+              <column datatype='string' name='ParkName' ordinal='1' />
+              <column datatype='string' name='UnitCode' ordinal='2' />
+              <column datatype='string' name='ParkType' ordinal='3' />
+              <column datatype='string' name='Region' ordinal='4' />
+              <column datatype='string' name='State' ordinal='5' />
+              <column datatype='date' date-parse-format='yyyy' name='Year' ordinal='6' />
+              <column datatype='integer' name='Month' ordinal='7' />
+              <column datatype='integer' name='RecreationVisits' ordinal='8' />
+              <column datatype='integer' name='RecreationHours' ordinal='9' />
+              <column datatype='integer' name='TentCampers' ordinal='10' />
+              <column datatype='integer' name='RVCampers' ordinal='11' />
+              <column datatype='integer' name='Backcountry' ordinal='12' />
+              <column datatype='string' name='YearCategory' ordinal='13' />
+              <column datatype='string' name='MonthName' ordinal='14' />
+              <column datatype='string' name='Season' ordinal='15' />
+              <column datatype='real' name='HoursPerVisit' ordinal='16' />
+              <column datatype='integer' name='RecreationVisits2015Rank' ordinal='17' />
+              <column datatype='integer' name='RecreationHours2015Rank' ordinal='18' />
+              <column datatype='integer' name='RecreationVisits2016Rank' ordinal='19' />
+              <column datatype='integer' name='RecreationHours2016Rank' ordinal='20' />
+              <column datatype='integer' name='RecreationVisits2017Rank' ordinal='21' />
+              <column datatype='integer' name='RecreationHours2017Rank' ordinal='22' />
+              <column datatype='integer' name='RecreationVisits2018Rank' ordinal='23' />
+              <column datatype='integer' name='RecreationHours2018Rank' ordinal='24' />
+              <column datatype='integer' name='RecreationVisits2019Rank' ordinal='25' />
+              <column datatype='integer' name='RecreationHours2019Rank' ordinal='26' />
+              <column datatype='integer' name='RecreationVisits2020Rank' ordinal='27' />
+              <column datatype='integer' name='RecreationHours2020Rank' ordinal='28' />
+              <column datatype='integer' name='RecreationVisits2021Rank' ordinal='29' />
+              <column datatype='integer' name='RecreationHours2021Rank' ordinal='30' />
+              <column datatype='integer' name='RecreationVisits2022Rank' ordinal='31' />
+              <column datatype='integer' name='RecreationHours2022Rank' ordinal='32' />
+              <column datatype='integer' name='RecreationVisits2023Rank' ordinal='33' />
+              <column datatype='integer' name='RecreationHours2023Rank' ordinal='34' />
+              <column datatype='integer' name='RecreationVisits2024Rank' ordinal='35' />
+              <column datatype='integer' name='RecreationHours2024Rank' ordinal='36' />
+              <column datatype='integer' name='RecreationVisits2025Rank' ordinal='37' />
+              <column datatype='integer' name='RecreationHours2025Rank' ordinal='38' />
+              <column datatype='real' name='PrePandemicVisitsAvgRank' ordinal='39' />
+              <column datatype='real' name='PrePandemicHoursAvgRank' ordinal='40' />
+              <column datatype='real' name='PostPandemicVisitsAvgRank' ordinal='41' />
+              <column datatype='real' name='PostPandemicHoursAvgRank' ordinal='42' />
+              <column datatype='real' name='VisitsRankChange' ordinal='43' />
+              <column datatype='real' name='HoursRankChange' ordinal='44' />
+              <column datatype='real' name='PrePandemicAvgVisits' ordinal='45' />
+              <column datatype='real' name='PrePandemicAvgHours' ordinal='46' />
+              <column datatype='real' name='LockdownAvgVisits' ordinal='47' />
+              <column datatype='real' name='LockdownAvgHours' ordinal='48' />
+              <column datatype='real' name='PostPandemicAvgVisits' ordinal='49' />
+              <column datatype='real' name='PostPandemicAvgHours' ordinal='50' />
+              <column datatype='real' name='VisitsPreToLockdownPct' ordinal='51' />
+              <column datatype='real' name='VisitsLockdownToPostPct' ordinal='52' />
+              <column datatype='real' name='VisitsPreToPostPct' ordinal='53' />
+            </columns>
+          </relation>
+          <relation connection='ogrdirect.1isgxb20hzk8bq1fcwp8c1loo46m' name='NPS_Boundaries' table='[NPS_Boundaries]' type='table'>
+            <columns>
+              <column datatype='datetime' name='creationdate' ordinal='0' />
+              <column datatype='datetime' name='editdate' ordinal='1' />
+              <column datatype='integer' name='areaid' ordinal='2' />
+              <column datatype='string' name='unit_code' ordinal='3' />
+              <column datatype='string' name='gis_notes' ordinal='4' />
+              <column datatype='string' name='unit_name' ordinal='5' />
+              <column datatype='datetime' name='date_edit' ordinal='6' />
+              <column datatype='string' name='state' ordinal='7' />
+              <column datatype='string' name='region' ordinal='8' />
+              <column datatype='string' name='unit_type' ordinal='9' />
+              <column datatype='string' name='created_by' ordinal='10' />
+              <column datatype='string' name='metadata' ordinal='11' />
+              <column datatype='string' name='parkname' ordinal='12' />
+              <column datatype='real' name='shape_Length' ordinal='13' />
+              <column datatype='real' name='shape_Area' ordinal='14' />
+              <column datatype='spatial' name='Geometry' ordinal='15' />
+            </columns>
+          </relation>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>F1</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[F1]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>F1</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ParkName</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[ParkName]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>ParkName</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>UnitCode</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[UnitCode]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>UnitCode</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ParkType</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[ParkType]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>ParkType</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Region</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Region]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>Region</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>State</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[State]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>State</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Year</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[Year]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>Year</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Month</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Month]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>Month</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>RecreationVisits</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[RecreationVisits]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>RecreationVisits</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>RecreationHours</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[RecreationHours]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>RecreationHours</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>TentCampers</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[TentCampers]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>TentCampers</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>RVCampers</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[RVCampers]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>RVCampers</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Backcountry</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Backcountry]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>Backcountry</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>YearCategory</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[YearCategory]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>YearCategory</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>MonthName</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[MonthName]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>MonthName</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Season</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Season]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>Season</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>HoursPerVisit</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[HoursPerVisit]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>HoursPerVisit</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>RecreationVisits2015Rank</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[RecreationVisits2015Rank]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>RecreationVisits2015Rank</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>RecreationHours2015Rank</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[RecreationHours2015Rank]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>RecreationHours2015Rank</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>RecreationVisits2016Rank</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[RecreationVisits2016Rank]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>RecreationVisits2016Rank</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>RecreationHours2016Rank</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[RecreationHours2016Rank]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>RecreationHours2016Rank</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>RecreationVisits2017Rank</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[RecreationVisits2017Rank]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>RecreationVisits2017Rank</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>RecreationHours2017Rank</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[RecreationHours2017Rank]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>RecreationHours2017Rank</remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>RecreationVisits2018Rank</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[RecreationVisits2018Rank]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>RecreationVisits2018Rank</remote-alias>
+            <ordinal>23</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>RecreationHours2018Rank</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[RecreationHours2018Rank]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>RecreationHours2018Rank</remote-alias>
+            <ordinal>24</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>RecreationVisits2019Rank</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[RecreationVisits2019Rank]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>RecreationVisits2019Rank</remote-alias>
+            <ordinal>25</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>RecreationHours2019Rank</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[RecreationHours2019Rank]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>RecreationHours2019Rank</remote-alias>
+            <ordinal>26</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>RecreationVisits2020Rank</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[RecreationVisits2020Rank]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>RecreationVisits2020Rank</remote-alias>
+            <ordinal>27</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>RecreationHours2020Rank</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[RecreationHours2020Rank]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>RecreationHours2020Rank</remote-alias>
+            <ordinal>28</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>RecreationVisits2021Rank</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[RecreationVisits2021Rank]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>RecreationVisits2021Rank</remote-alias>
+            <ordinal>29</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>RecreationHours2021Rank</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[RecreationHours2021Rank]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>RecreationHours2021Rank</remote-alias>
+            <ordinal>30</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>RecreationVisits2022Rank</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[RecreationVisits2022Rank]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>RecreationVisits2022Rank</remote-alias>
+            <ordinal>31</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>RecreationHours2022Rank</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[RecreationHours2022Rank]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>RecreationHours2022Rank</remote-alias>
+            <ordinal>32</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>RecreationVisits2023Rank</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[RecreationVisits2023Rank]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>RecreationVisits2023Rank</remote-alias>
+            <ordinal>33</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>RecreationHours2023Rank</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[RecreationHours2023Rank]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>RecreationHours2023Rank</remote-alias>
+            <ordinal>34</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>RecreationVisits2024Rank</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[RecreationVisits2024Rank]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>RecreationVisits2024Rank</remote-alias>
+            <ordinal>35</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>RecreationHours2024Rank</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[RecreationHours2024Rank]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>RecreationHours2024Rank</remote-alias>
+            <ordinal>36</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>RecreationVisits2025Rank</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[RecreationVisits2025Rank]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>RecreationVisits2025Rank</remote-alias>
+            <ordinal>37</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>RecreationHours2025Rank</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[RecreationHours2025Rank]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>RecreationHours2025Rank</remote-alias>
+            <ordinal>38</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>PrePandemicVisitsAvgRank</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[PrePandemicVisitsAvgRank]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>PrePandemicVisitsAvgRank</remote-alias>
+            <ordinal>39</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>PrePandemicHoursAvgRank</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[PrePandemicHoursAvgRank]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>PrePandemicHoursAvgRank</remote-alias>
+            <ordinal>40</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>PostPandemicVisitsAvgRank</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[PostPandemicVisitsAvgRank]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>PostPandemicVisitsAvgRank</remote-alias>
+            <ordinal>41</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>PostPandemicHoursAvgRank</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[PostPandemicHoursAvgRank]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>PostPandemicHoursAvgRank</remote-alias>
+            <ordinal>42</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>VisitsRankChange</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[VisitsRankChange]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>VisitsRankChange</remote-alias>
+            <ordinal>43</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>HoursRankChange</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[HoursRankChange]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>HoursRankChange</remote-alias>
+            <ordinal>44</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>PrePandemicAvgVisits</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[PrePandemicAvgVisits]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>PrePandemicAvgVisits</remote-alias>
+            <ordinal>45</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>PrePandemicAvgHours</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[PrePandemicAvgHours]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>PrePandemicAvgHours</remote-alias>
+            <ordinal>46</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>LockdownAvgVisits</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[LockdownAvgVisits]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>LockdownAvgVisits</remote-alias>
+            <ordinal>47</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>LockdownAvgHours</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[LockdownAvgHours]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>LockdownAvgHours</remote-alias>
+            <ordinal>48</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>PostPandemicAvgVisits</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[PostPandemicAvgVisits]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>PostPandemicAvgVisits</remote-alias>
+            <ordinal>49</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>PostPandemicAvgHours</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[PostPandemicAvgHours]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>PostPandemicAvgHours</remote-alias>
+            <ordinal>50</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>VisitsPreToLockdownPct</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[VisitsPreToLockdownPct]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>VisitsPreToLockdownPct</remote-alias>
+            <ordinal>51</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>VisitsLockdownToPostPct</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[VisitsLockdownToPostPct]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>VisitsLockdownToPostPct</remote-alias>
+            <ordinal>52</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>VisitsPreToPostPct</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[VisitsPreToPostPct]</local-name>
+            <parent-name>[nps_cleaned_python.csv]</parent-name>
+            <remote-alias>VisitsPreToPostPct</remote-alias>
+            <ordinal>53</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>creationdate</remote-name>
+            <remote-type>135</remote-type>
+            <local-name>[creationdate]</local-name>
+            <parent-name>[NPS_Boundaries]</parent-name>
+            <remote-alias>creationdate</remote-alias>
+            <ordinal>54</ordinal>
+            <local-type>datetime</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[NPS_Boundaries_627B48F606D649AC8C89343F41FE337C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>editdate</remote-name>
+            <remote-type>135</remote-type>
+            <local-name>[editdate]</local-name>
+            <parent-name>[NPS_Boundaries]</parent-name>
+            <remote-alias>editdate</remote-alias>
+            <ordinal>55</ordinal>
+            <local-type>datetime</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[NPS_Boundaries_627B48F606D649AC8C89343F41FE337C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>areaid</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[areaid]</local-name>
+            <parent-name>[NPS_Boundaries]</parent-name>
+            <remote-alias>areaid</remote-alias>
+            <ordinal>56</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[NPS_Boundaries_627B48F606D649AC8C89343F41FE337C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>unit_code</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[unit_code]</local-name>
+            <parent-name>[NPS_Boundaries]</parent-name>
+            <remote-alias>unit_code</remote-alias>
+            <ordinal>57</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[NPS_Boundaries_627B48F606D649AC8C89343F41FE337C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>gis_notes</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[gis_notes]</local-name>
+            <parent-name>[NPS_Boundaries]</parent-name>
+            <remote-alias>gis_notes</remote-alias>
+            <ordinal>58</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[NPS_Boundaries_627B48F606D649AC8C89343F41FE337C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>unit_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[unit_name]</local-name>
+            <parent-name>[NPS_Boundaries]</parent-name>
+            <remote-alias>unit_name</remote-alias>
+            <ordinal>59</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[NPS_Boundaries_627B48F606D649AC8C89343F41FE337C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>date_edit</remote-name>
+            <remote-type>135</remote-type>
+            <local-name>[date_edit]</local-name>
+            <parent-name>[NPS_Boundaries]</parent-name>
+            <remote-alias>date_edit</remote-alias>
+            <ordinal>60</ordinal>
+            <local-type>datetime</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[NPS_Boundaries_627B48F606D649AC8C89343F41FE337C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>state</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[state]</local-name>
+            <parent-name>[NPS_Boundaries]</parent-name>
+            <remote-alias>state</remote-alias>
+            <ordinal>61</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[NPS_Boundaries_627B48F606D649AC8C89343F41FE337C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>region</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[region]</local-name>
+            <parent-name>[NPS_Boundaries]</parent-name>
+            <remote-alias>region</remote-alias>
+            <ordinal>62</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[NPS_Boundaries_627B48F606D649AC8C89343F41FE337C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>unit_type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[unit_type]</local-name>
+            <parent-name>[NPS_Boundaries]</parent-name>
+            <remote-alias>unit_type</remote-alias>
+            <ordinal>63</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[NPS_Boundaries_627B48F606D649AC8C89343F41FE337C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>created_by</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[created_by]</local-name>
+            <parent-name>[NPS_Boundaries]</parent-name>
+            <remote-alias>created_by</remote-alias>
+            <ordinal>64</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[NPS_Boundaries_627B48F606D649AC8C89343F41FE337C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>metadata</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[metadata]</local-name>
+            <parent-name>[NPS_Boundaries]</parent-name>
+            <remote-alias>metadata</remote-alias>
+            <ordinal>65</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[NPS_Boundaries_627B48F606D649AC8C89343F41FE337C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>parkname</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[parkname]</local-name>
+            <parent-name>[NPS_Boundaries]</parent-name>
+            <remote-alias>parkname</remote-alias>
+            <ordinal>66</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[NPS_Boundaries_627B48F606D649AC8C89343F41FE337C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>shape_Length</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[shape_Length]</local-name>
+            <parent-name>[NPS_Boundaries]</parent-name>
+            <remote-alias>shape_Length</remote-alias>
+            <ordinal>67</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[NPS_Boundaries_627B48F606D649AC8C89343F41FE337C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>shape_Area</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[shape_Area]</local-name>
+            <parent-name>[NPS_Boundaries]</parent-name>
+            <remote-alias>shape_Area</remote-alias>
+            <ordinal>68</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[NPS_Boundaries_627B48F606D649AC8C89343F41FE337C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Geometry</remote-name>
+            <remote-type>8</remote-type>
+            <local-name>[Geometry]</local-name>
+            <parent-name>[NPS_Boundaries]</parent-name>
+            <remote-alias>Geometry</remote-alias>
+            <ordinal>69</ordinal>
+            <local-type>spatial</local-type>
+            <aggregation>Collect</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[NPS_Boundaries_627B48F606D649AC8C89343F41FE337C]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Hours Per Visit' datatype='real' name='[HoursPerVisit]' role='measure' type='quantitative' />
+      <column caption='Month Name' datatype='string' name='[MonthName]' role='dimension' type='nominal' />
+      <column datatype='integer' name='[Month]' role='dimension' type='quantitative' />
+      <column caption='Park Name' datatype='string' name='[ParkName]' role='dimension' type='nominal' />
+      <column caption='Park Type' datatype='string' name='[ParkType]' role='dimension' type='nominal' />
+      <column aggregation='Sum' datatype='real' name='[PostPandemicHoursAvgRank]' role='dimension' type='ordinal' />
+      <column aggregation='Sum' datatype='real' name='[PostPandemicVisitsAvgRank]' role='dimension' type='ordinal' />
+      <column aggregation='Sum' datatype='real' name='[PrePandemicHoursAvgRank]' role='dimension' type='ordinal' />
+      <column aggregation='Sum' datatype='real' name='[PrePandemicVisitsAvgRank]' role='dimension' type='ordinal' />
+      <column caption='RV Campers' datatype='integer' name='[RVCampers]' role='measure' type='quantitative' />
+      <column aggregation='Sum' datatype='integer' name='[RecreationHours2015Rank]' role='dimension' type='ordinal' />
+      <column aggregation='Sum' datatype='integer' name='[RecreationHours2016Rank]' role='dimension' type='ordinal' />
+      <column aggregation='Sum' datatype='integer' name='[RecreationHours2017Rank]' role='dimension' type='ordinal' />
+      <column aggregation='Sum' datatype='integer' name='[RecreationHours2018Rank]' role='dimension' type='ordinal' />
+      <column aggregation='Sum' datatype='integer' name='[RecreationHours2019Rank]' role='dimension' type='ordinal' />
+      <column aggregation='Sum' datatype='integer' name='[RecreationHours2020Rank]' role='dimension' type='ordinal' />
+      <column aggregation='Sum' datatype='integer' name='[RecreationHours2021Rank]' role='dimension' type='ordinal' />
+      <column aggregation='Sum' datatype='integer' name='[RecreationHours2022Rank]' role='dimension' type='ordinal' />
+      <column aggregation='Sum' datatype='integer' name='[RecreationHours2023Rank]' role='dimension' type='ordinal' />
+      <column aggregation='Sum' datatype='integer' name='[RecreationHours2024Rank]' role='dimension' type='ordinal' />
+      <column aggregation='Sum' datatype='integer' name='[RecreationHours2025Rank]' role='dimension' type='ordinal' />
+      <column caption='Recreation Hours' datatype='integer' name='[RecreationHours]' role='measure' type='quantitative' />
+      <column aggregation='Sum' datatype='integer' name='[RecreationVisits2015Rank]' role='dimension' type='ordinal' />
+      <column aggregation='Sum' datatype='integer' name='[RecreationVisits2016Rank]' role='dimension' type='ordinal' />
+      <column aggregation='Sum' datatype='integer' name='[RecreationVisits2017Rank]' role='dimension' type='ordinal' />
+      <column aggregation='Sum' datatype='integer' name='[RecreationVisits2018Rank]' role='dimension' type='ordinal' />
+      <column aggregation='Sum' datatype='integer' name='[RecreationVisits2019Rank]' role='dimension' type='ordinal' />
+      <column aggregation='Sum' datatype='integer' name='[RecreationVisits2020Rank]' role='dimension' type='ordinal' />
+      <column aggregation='Sum' datatype='integer' name='[RecreationVisits2021Rank]' role='dimension' type='ordinal' />
+      <column aggregation='Sum' datatype='integer' name='[RecreationVisits2022Rank]' role='dimension' type='ordinal' />
+      <column aggregation='Sum' datatype='integer' name='[RecreationVisits2023Rank]' role='dimension' type='ordinal' />
+      <column aggregation='Sum' datatype='integer' name='[RecreationVisits2024Rank]' role='dimension' type='ordinal' />
+      <column aggregation='Sum' datatype='integer' name='[RecreationVisits2025Rank]' role='dimension' type='ordinal' />
+      <column caption='Recreation Visits' datatype='integer' name='[RecreationVisits]' role='measure' type='quantitative' />
+      <column datatype='string' name='[State]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+      <column caption='Tent Campers' datatype='integer' name='[TentCampers]' role='measure' type='quantitative' />
+      <column caption='Unit Code' datatype='string' name='[UnitCode]' role='dimension' type='nominal' />
+      <column caption='Year Category' datatype='string' name='[YearCategory]' role='dimension' type='nominal' />
+      <column datatype='date' default-format='*yyyy' name='[Year]' role='dimension' type='quantitative' />
+      <column caption='NPS_Boundaries' datatype='table' name='[__tableau_internal_object_id__].[NPS_Boundaries_627B48F606D649AC8C89343F41FE337C]' role='measure' type='quantitative' />
+      <column caption='nps_cleaned_python.csv' datatype='table' name='[__tableau_internal_object_id__].[nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48]' role='measure' type='quantitative' />
+      <column caption='Areaid' datatype='integer' name='[areaid]' role='measure' type='quantitative' />
+      <column caption='Created By' datatype='string' name='[created_by]' role='dimension' type='nominal' />
+      <column caption='Creationdate' datatype='datetime' name='[creationdate]' role='dimension' type='ordinal' />
+      <column caption='Date Edit' datatype='datetime' name='[date_edit]' role='dimension' type='ordinal' />
+      <column caption='Editdate' datatype='datetime' name='[editdate]' role='dimension' type='ordinal' />
+      <column caption='Gis Notes' datatype='string' name='[gis_notes]' role='dimension' type='nominal' />
+      <column caption='Metadata' datatype='string' name='[metadata]' role='dimension' type='nominal' />
+      <column caption='Parkname' datatype='string' name='[parkname]' role='dimension' type='nominal' />
+      <column caption='Region1' datatype='string' name='[region]' role='dimension' type='nominal' />
+      <column caption='shape Area' datatype='real' name='[shape_Area]' role='measure' type='quantitative' />
+      <column caption='shape Length' datatype='real' name='[shape_Length]' role='measure' type='quantitative' />
+      <column caption='State1' datatype='string' name='[state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+      <column caption='Unit Code1' datatype='string' name='[unit_code]' role='dimension' type='nominal' />
+      <column caption='Unit Name' datatype='string' name='[unit_name]' role='dimension' type='nominal' />
+      <column caption='Unit Type' datatype='string' name='[unit_type]' role='dimension' type='nominal' />
+      <column-instance column='[Forecast Indicator]' derivation='None' forecast-column-base='[Forecast Indicator]' forecast-column-type='forecast-indicator' name='[none:Forecast Indicator:nk]' pivot='key' type='nominal' />
+      <column-instance column='[ParkName]' derivation='None' name='[none:ParkName:nk]' pivot='key' type='nominal' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:Forecast Indicator:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;Actual&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Estimate&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:ParkName:nk]' type='palette'>
+            <map to='#499894'>
+              <bucket>&quot;Capitol Reef NP&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Guadalupe Mountains NP&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Petrified Forest NP&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Acadia NP&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Gateway Arch NP&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Lassen Volcanic NP&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Wrangell-St. Elias NP &amp; PRES&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Biscayne NP&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Great Smoky Mountains NP&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;National Park of American Samoa&quot;</bucket>
+            </map>
+            <map to='#76b7b2'>
+              <bucket>&quot;Grand Teton NP&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Congaree NP&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Indiana Dunes NP&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Saguaro NP&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Carlsbad Caverns NP&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Haleakala NP&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Pinnacles NP&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Black Canyon of the Gunnison NP&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Great Basin NP&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;New River Gorge NP &amp; PRES&quot;</bucket>
+            </map>
+            <map to='#9c755f'>
+              <bucket>&quot;Yosemite NP&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Everglades NP&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Kobuk Valley NP&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;White Sands NP&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Arches NP&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Glacier Bay NP &amp; PRES&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Mammoth Cave NP&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Denali NP &amp; PRES&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Kenai Fjords NP&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Rocky Mountain NP&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Virgin Islands NP&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Bryce Canyon NP&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Great Sand Dunes NP &amp; PRES&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;North Cascades NP&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Crater Lake NP&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Isle Royale NP&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Sequoia NP&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Zion NP&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Cuyahoga Valley NP&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Joshua Tree NP&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Shenandoah NP&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Dry Tortugas NP&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Kings Canyon NP&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Voyageurs NP&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Gates of the Arctic NP &amp; PRES&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Lake Clark NP &amp; PRES&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Wind Cave NP&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Channel Islands NP&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Grand Canyon NP&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Hawaii Volcanoes NP&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Redwood NP&quot;</bucket>
+            </map>
+            <map to='#edc948'>
+              <bucket>&quot;Olympic NP&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Canyonlands NP&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Badlands NP&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Glacier NP&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Mesa Verde NP&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Death Valley NP&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Katmai NP &amp; PRES&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Theodore Roosevelt NP&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Chiricahua NP&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Hot Springs NP&quot;</bucket>
+            </map>
+            <map to='#ff9da7'>
+              <bucket>&quot;Yellowstone NP&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Big Bend NP&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Mount Rainier NP&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <default-sorts>
+        <manual-sort column='[none:Forecast Indicator:nk]' direction='ASC'>
+          <dictionary>
+            <bucket>&quot;Actual&quot;</bucket>
+            <bucket>&quot;Estimate&quot;</bucket>
+          </dictionary>
+        </manual-sort>
+      </default-sorts>
+      <field-sort-info field-sort-order-type='custom-order'>
+        <field-sort-custom-order field='F1' />
+        <field-sort-custom-order field='ParkName' />
+        <field-sort-custom-order field='UnitCode' />
+        <field-sort-custom-order field='ParkType' />
+        <field-sort-custom-order field='Region' />
+        <field-sort-custom-order field='State' />
+        <field-sort-custom-order field='Year' />
+        <field-sort-custom-order field='Calculation_2768851778699265' />
+        <field-sort-custom-order field='Month' />
+        <field-sort-custom-order field='RecreationVisits' />
+        <field-sort-custom-order field='RecreationHours' />
+        <field-sort-custom-order field='TentCampers' />
+        <field-sort-custom-order field='RVCampers' />
+        <field-sort-custom-order field='Backcountry' />
+        <field-sort-custom-order field='YearCategory' />
+        <field-sort-custom-order field='MonthName' />
+        <field-sort-custom-order field='HoursPerVisit' />
+      </field-sort-info>
+      <object-graph>
+        <objects>
+          <object caption='NPS_Boundaries' id='NPS_Boundaries_627B48F606D649AC8C89343F41FE337C'>
+            <properties context=''>
+              <relation connection='ogrdirect.1isgxb20hzk8bq1fcwp8c1loo46m' name='NPS_Boundaries' table='[NPS_Boundaries]' type='table'>
+                <columns>
+                  <column datatype='datetime' name='creationdate' ordinal='0' />
+                  <column datatype='datetime' name='editdate' ordinal='1' />
+                  <column datatype='integer' name='areaid' ordinal='2' />
+                  <column datatype='string' name='unit_code' ordinal='3' />
+                  <column datatype='string' name='gis_notes' ordinal='4' />
+                  <column datatype='string' name='unit_name' ordinal='5' />
+                  <column datatype='datetime' name='date_edit' ordinal='6' />
+                  <column datatype='string' name='state' ordinal='7' />
+                  <column datatype='string' name='region' ordinal='8' />
+                  <column datatype='string' name='unit_type' ordinal='9' />
+                  <column datatype='string' name='created_by' ordinal='10' />
+                  <column datatype='string' name='metadata' ordinal='11' />
+                  <column datatype='string' name='parkname' ordinal='12' />
+                  <column datatype='real' name='shape_Length' ordinal='13' />
+                  <column datatype='real' name='shape_Area' ordinal='14' />
+                  <column datatype='spatial' name='Geometry' ordinal='15' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+          <object caption='nps_cleaned_python.csv' id='nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48'>
+            <properties context=''>
+              <relation connection='textscan.1pc84wp1ksp1b518mz4td0ajm19w' name='nps_cleaned_python.csv' table='[nps_cleaned_python#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='integer' name='F1' ordinal='0' />
+                  <column datatype='string' name='ParkName' ordinal='1' />
+                  <column datatype='string' name='UnitCode' ordinal='2' />
+                  <column datatype='string' name='ParkType' ordinal='3' />
+                  <column datatype='string' name='Region' ordinal='4' />
+                  <column datatype='string' name='State' ordinal='5' />
+                  <column datatype='date' date-parse-format='yyyy' name='Year' ordinal='6' />
+                  <column datatype='integer' name='Month' ordinal='7' />
+                  <column datatype='integer' name='RecreationVisits' ordinal='8' />
+                  <column datatype='integer' name='RecreationHours' ordinal='9' />
+                  <column datatype='integer' name='TentCampers' ordinal='10' />
+                  <column datatype='integer' name='RVCampers' ordinal='11' />
+                  <column datatype='integer' name='Backcountry' ordinal='12' />
+                  <column datatype='string' name='YearCategory' ordinal='13' />
+                  <column datatype='string' name='MonthName' ordinal='14' />
+                  <column datatype='string' name='Season' ordinal='15' />
+                  <column datatype='real' name='HoursPerVisit' ordinal='16' />
+                  <column datatype='integer' name='RecreationVisits2015Rank' ordinal='17' />
+                  <column datatype='integer' name='RecreationHours2015Rank' ordinal='18' />
+                  <column datatype='integer' name='RecreationVisits2016Rank' ordinal='19' />
+                  <column datatype='integer' name='RecreationHours2016Rank' ordinal='20' />
+                  <column datatype='integer' name='RecreationVisits2017Rank' ordinal='21' />
+                  <column datatype='integer' name='RecreationHours2017Rank' ordinal='22' />
+                  <column datatype='integer' name='RecreationVisits2018Rank' ordinal='23' />
+                  <column datatype='integer' name='RecreationHours2018Rank' ordinal='24' />
+                  <column datatype='integer' name='RecreationVisits2019Rank' ordinal='25' />
+                  <column datatype='integer' name='RecreationHours2019Rank' ordinal='26' />
+                  <column datatype='integer' name='RecreationVisits2020Rank' ordinal='27' />
+                  <column datatype='integer' name='RecreationHours2020Rank' ordinal='28' />
+                  <column datatype='integer' name='RecreationVisits2021Rank' ordinal='29' />
+                  <column datatype='integer' name='RecreationHours2021Rank' ordinal='30' />
+                  <column datatype='integer' name='RecreationVisits2022Rank' ordinal='31' />
+                  <column datatype='integer' name='RecreationHours2022Rank' ordinal='32' />
+                  <column datatype='integer' name='RecreationVisits2023Rank' ordinal='33' />
+                  <column datatype='integer' name='RecreationHours2023Rank' ordinal='34' />
+                  <column datatype='integer' name='RecreationVisits2024Rank' ordinal='35' />
+                  <column datatype='integer' name='RecreationHours2024Rank' ordinal='36' />
+                  <column datatype='integer' name='RecreationVisits2025Rank' ordinal='37' />
+                  <column datatype='integer' name='RecreationHours2025Rank' ordinal='38' />
+                  <column datatype='real' name='PrePandemicVisitsAvgRank' ordinal='39' />
+                  <column datatype='real' name='PrePandemicHoursAvgRank' ordinal='40' />
+                  <column datatype='real' name='PostPandemicVisitsAvgRank' ordinal='41' />
+                  <column datatype='real' name='PostPandemicHoursAvgRank' ordinal='42' />
+                  <column datatype='real' name='VisitsRankChange' ordinal='43' />
+                  <column datatype='real' name='HoursRankChange' ordinal='44' />
+                  <column datatype='real' name='PrePandemicAvgVisits' ordinal='45' />
+                  <column datatype='real' name='PrePandemicAvgHours' ordinal='46' />
+                  <column datatype='real' name='LockdownAvgVisits' ordinal='47' />
+                  <column datatype='real' name='LockdownAvgHours' ordinal='48' />
+                  <column datatype='real' name='PostPandemicAvgVisits' ordinal='49' />
+                  <column datatype='real' name='PostPandemicAvgHours' ordinal='50' />
+                  <column datatype='real' name='VisitsPreToLockdownPct' ordinal='51' />
+                  <column datatype='real' name='VisitsLockdownToPostPct' ordinal='52' />
+                  <column datatype='real' name='VisitsPreToPostPct' ordinal='53' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+        <relationships>
+          <relationship>
+            <expression op='='>
+              <expression op='[UnitCode]' />
+              <expression op='[unit_code]' />
+            </expression>
+            <first-end-point object-id='nps_cleaned_python.csv_A447F9A9C1664BA2A748BBBA272AEE48' />
+            <second-end-point object-id='NPS_Boundaries_627B48F606D649AC8C89343F41FE337C' />
+          </relationship>
+        </relationships>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <mapsources>
+    <mapsource name='Tableau' />
+  </mapsources>
+  <actions>
+    <edit-parameter-action caption='Parameter1' name='[Action1_DCD164B4EF974A75BDA9D655AC24A7AB]'>
+      <activation type='on-select' />
+      <source type='sheet' worksheet='Line Rec Hrs' />
+      <agg-type type='max' />
+      <clear-option type='assign-fixed-value' value='i:810348564' />
+      <params>
+        <param name='source-field' value='[federated.0vr954f0133ua61el8u241p1gs14].[sum:RecreationHours:qk]' />
+        <param name='target-parameter' value='[Parameters].[AxisEnd]' />
+      </params>
+    </edit-parameter-action>
+  </actions>
+  <worksheets>
+    <worksheet name='Line Rec Hrs'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='nps_cleaned_python.csv+ (Multiple Connections)' name='federated.0vr954f0133ua61el8u241p1gs14' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0vr954f0133ua61el8u241p1gs14'>
+            <column caption='Recreation Hours' datatype='integer' name='[RecreationHours]' role='measure' type='quantitative' />
+            <column datatype='date' default-format='*yyyy' name='[Year]' role='dimension' type='quantitative' />
+            <column-instance column='[RecreationHours]' derivation='Sum' name='[sum:RecreationHours:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Year]' derivation='Year-Trunc' name='[tyr:Year:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0vr954f0133ua61el8u241p1gs14].[sum:RecreationHours:qk]' field-type='quantitative' min='0' range-type='fixedmin' scope='rows' type='space' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <trendline enable-confidence-bands='false' enable-instant-analytics='true' enabled='true' exclude-color='false' exclude-intercept='false' fit='linear' />
+          </pane>
+        </panes>
+        <rows>[federated.0vr954f0133ua61el8u241p1gs14].[sum:RecreationHours:qk]</rows>
+        <cols>[federated.0vr954f0133ua61el8u241p1gs14].[tyr:Year:qk]</cols>
+      </table>
+      <simple-id uuid='{D999B955-ABAD-4052-B279-B38DBFB672FF}' />
+    </worksheet>
+    <worksheet name='Line Rec Visits'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='nps_cleaned_python.csv+ (Multiple Connections)' name='federated.0vr954f0133ua61el8u241p1gs14' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0vr954f0133ua61el8u241p1gs14'>
+            <column caption='Recreation Visits' datatype='integer' name='[RecreationVisits]' role='measure' type='quantitative' />
+            <column datatype='date' default-format='*yyyy' name='[Year]' role='dimension' type='quantitative' />
+            <column-instance column='[RecreationVisits]' derivation='Sum' name='[sum:RecreationVisits:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Year]' derivation='Year-Trunc' name='[tyr:Year:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <trendline enable-confidence-bands='false' enable-instant-analytics='true' enabled='true' exclude-color='false' exclude-intercept='false' fit='linear' />
+          </pane>
+        </panes>
+        <rows>[federated.0vr954f0133ua61el8u241p1gs14].[sum:RecreationVisits:qk]</rows>
+        <cols>[federated.0vr954f0133ua61el8u241p1gs14].[tyr:Year:qk]</cols>
+      </table>
+      <simple-id uuid='{8063EFF5-D31A-421E-B3E2-8D396FF0E337}' />
+    </worksheet>
+    <worksheet name='Map'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='nps_cleaned_python.csv+ (Multiple Connections)' name='federated.0vr954f0133ua61el8u241p1gs14' />
+          </datasources>
+          <mapsources>
+            <mapsource name='Tableau' />
+          </mapsources>
+          <datasource-dependencies datasource='federated.0vr954f0133ua61el8u241p1gs14'>
+            <column datatype='spatial' name='[Geometry]' role='measure' type='nominal' />
+            <column caption='Recreation Hours' datatype='integer' name='[RecreationHours]' role='measure' type='quantitative' />
+            <column caption='Recreation Visits' datatype='integer' name='[RecreationVisits]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column-instance column='[Geometry]' derivation='Collect' name='[clct:Geometry:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[parkname]' derivation='None' name='[none:parkname:nk]' pivot='key' type='nominal' />
+            <column-instance column='[unit_type]' derivation='None' name='[none:unit_type:nk]' pivot='key' type='nominal' />
+            <column caption='Parkname' datatype='string' name='[parkname]' role='dimension' type='nominal' />
+            <column-instance column='[RecreationHours]' derivation='Sum' name='[sum:RecreationHours:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[RecreationVisits]' derivation='Sum' name='[sum:RecreationVisits:qk]' pivot='key' type='quantitative' />
+            <column caption='Unit Type' datatype='string' name='[unit_type]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0vr954f0133ua61el8u241p1gs14].[none:unit_type:nk]'>
+            <groupfilter function='member' level='[none:unit_type:nk]' member='&quot;National Parks&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0vr954f0133ua61el8u241p1gs14].[none:unit_type:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0vr954f0133ua61el8u241p1gs14].[Longitude (generated)]' field-type='quantitative' max='-7545961.6792818997' min='-14068665.897599082' projection='EPSG:3857' range-type='fixed' scope='cols' type='space' />
+            <encoding attr='space' class='0' field='[federated.0vr954f0133ua61el8u241p1gs14].[Latitude (generated)]' field-type='quantitative' max='6574524.4962317608' min='2873747.9285531091' projection='EPSG:3857' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.0vr954f0133ua61el8u241p1gs14].[sum:RecreationVisits:qk]' palette='red_10_0' type='interpolated' />
+          </style-rule>
+          <style-rule element='map'>
+            <format attr='washout' value='0.0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <lod column='[federated.0vr954f0133ua61el8u241p1gs14].[none:Region:nk]' />
+              <lod column='[federated.0vr954f0133ua61el8u241p1gs14].[clct:Geometry:nk]' />
+              <lod column='[federated.0vr954f0133ua61el8u241p1gs14].[none:parkname:nk]' />
+              <lod column='[federated.0vr954f0133ua61el8u241p1gs14].[sum:RecreationHours:qk]' />
+              <color column='[federated.0vr954f0133ua61el8u241p1gs14].[sum:RecreationVisits:qk]' />
+              <geometry column='[federated.0vr954f0133ua61el8u241p1gs14].[clct:Geometry:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='1' />
+                <format attr='mark-transparency' value='255' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0vr954f0133ua61el8u241p1gs14].[Latitude (generated)]</rows>
+        <cols>[federated.0vr954f0133ua61el8u241p1gs14].[Longitude (generated)]</cols>
+      </table>
+      <simple-id uuid='{EABF341A-2A77-426C-AC0B-12108A617ADA}' />
+    </worksheet>
+    <worksheet name='Post-COVID Rec Hrs'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='nps_cleaned_python.csv+ (Multiple Connections)' name='federated.0vr954f0133ua61el8u241p1gs14' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0vr954f0133ua61el8u241p1gs14'>
+            <column caption='Recreation Hours' datatype='integer' name='[RecreationHours]' role='measure' type='quantitative' />
+            <column datatype='date' default-format='*yyyy' name='[Year]' role='dimension' type='quantitative' />
+            <column-instance column='[RecreationHours]' derivation='Sum' name='[sum:RecreationHours:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Year]' derivation='Year-Trunc' name='[tyr:Year:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Year]' derivation='Year' name='[yr:Year:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0vr954f0133ua61el8u241p1gs14].[yr:Year:ok]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[yr:Year:ok]' member='2021' />
+              <groupfilter function='member' level='[yr:Year:ok]' member='2022' />
+              <groupfilter function='member' level='[yr:Year:ok]' member='2023' />
+              <groupfilter function='member' level='[yr:Year:ok]' member='2024' />
+              <groupfilter function='member' level='[yr:Year:ok]' member='2025' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0vr954f0133ua61el8u241p1gs14].[yr:Year:ok]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0vr954f0133ua61el8u241p1gs14].[sum:RecreationHours:qk]' field-type='quantitative' max='800000000' range-type='fixedmax' scope='rows' type='space' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <trendline enable-confidence-bands='false' enable-instant-analytics='true' enabled='true' exclude-color='false' exclude-intercept='false' fit='linear' />
+          </pane>
+        </panes>
+        <rows>[federated.0vr954f0133ua61el8u241p1gs14].[sum:RecreationHours:qk]</rows>
+        <cols>[federated.0vr954f0133ua61el8u241p1gs14].[tyr:Year:qk]</cols>
+      </table>
+      <simple-id uuid='{D696ED8A-791B-403C-9F17-0B6F54252C07}' />
+    </worksheet>
+    <worksheet name='Post-COVID Rec Visits'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='nps_cleaned_python.csv+ (Multiple Connections)' name='federated.0vr954f0133ua61el8u241p1gs14' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0vr954f0133ua61el8u241p1gs14'>
+            <column caption='Recreation Visits' datatype='integer' name='[RecreationVisits]' role='measure' type='quantitative' />
+            <column datatype='date' default-format='*yyyy' name='[Year]' role='dimension' type='quantitative' />
+            <column-instance column='[RecreationVisits]' derivation='Sum' name='[sum:RecreationVisits:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Year]' derivation='Year-Trunc' name='[tyr:Year:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Year]' derivation='Year' name='[yr:Year:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0vr954f0133ua61el8u241p1gs14].[yr:Year:ok]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[yr:Year:ok]' member='2021' />
+              <groupfilter function='member' level='[yr:Year:ok]' member='2022' />
+              <groupfilter function='member' level='[yr:Year:ok]' member='2023' />
+              <groupfilter function='member' level='[yr:Year:ok]' member='2024' />
+              <groupfilter function='member' level='[yr:Year:ok]' member='2025' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0vr954f0133ua61el8u241p1gs14].[yr:Year:ok]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <trendline enable-confidence-bands='false' enable-instant-analytics='true' enabled='true' exclude-color='false' exclude-intercept='false' fit='linear' />
+          </pane>
+        </panes>
+        <rows>[federated.0vr954f0133ua61el8u241p1gs14].[sum:RecreationVisits:qk]</rows>
+        <cols>[federated.0vr954f0133ua61el8u241p1gs14].[tyr:Year:qk]</cols>
+      </table>
+      <simple-id uuid='{446AECF7-FC55-4999-894F-D7F2235CBE27}' />
+    </worksheet>
+    <worksheet name='Pre-COVID Rec Hrs'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='nps_cleaned_python.csv+ (Multiple Connections)' name='federated.0vr954f0133ua61el8u241p1gs14' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0vr954f0133ua61el8u241p1gs14'>
+            <column caption='Recreation Hours' datatype='integer' name='[RecreationHours]' role='measure' type='quantitative' />
+            <column datatype='date' default-format='*yyyy' name='[Year]' role='dimension' type='quantitative' />
+            <column-instance column='[RecreationHours]' derivation='Sum' name='[sum:RecreationHours:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Year]' derivation='Year-Trunc' name='[tyr:Year:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Year]' derivation='Year' name='[yr:Year:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0vr954f0133ua61el8u241p1gs14].[yr:Year:ok]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[yr:Year:ok]' member='2015' />
+              <groupfilter function='member' level='[yr:Year:ok]' member='2016' />
+              <groupfilter function='member' level='[yr:Year:ok]' member='2017' />
+              <groupfilter function='member' level='[yr:Year:ok]' member='2018' />
+              <groupfilter function='member' level='[yr:Year:ok]' member='2019' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0vr954f0133ua61el8u241p1gs14].[yr:Year:ok]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <trendline enable-confidence-bands='false' enable-instant-analytics='true' enabled='true' exclude-color='false' exclude-intercept='false' fit='linear' />
+          </pane>
+        </panes>
+        <rows>[federated.0vr954f0133ua61el8u241p1gs14].[sum:RecreationHours:qk]</rows>
+        <cols>[federated.0vr954f0133ua61el8u241p1gs14].[tyr:Year:qk]</cols>
+      </table>
+      <simple-id uuid='{84F10324-3371-44ED-8B1E-DA87679C5CCF}' />
+    </worksheet>
+    <worksheet name='Pre-COVID Rec Visits'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='nps_cleaned_python.csv+ (Multiple Connections)' name='federated.0vr954f0133ua61el8u241p1gs14' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0vr954f0133ua61el8u241p1gs14'>
+            <column caption='Recreation Visits' datatype='integer' name='[RecreationVisits]' role='measure' type='quantitative' />
+            <column datatype='date' default-format='*yyyy' name='[Year]' role='dimension' type='quantitative' />
+            <column-instance column='[RecreationVisits]' derivation='Sum' name='[sum:RecreationVisits:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Year]' derivation='Year-Trunc' name='[tyr:Year:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Year]' derivation='Year' name='[yr:Year:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0vr954f0133ua61el8u241p1gs14].[yr:Year:ok]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[yr:Year:ok]' member='2015' />
+              <groupfilter function='member' level='[yr:Year:ok]' member='2016' />
+              <groupfilter function='member' level='[yr:Year:ok]' member='2017' />
+              <groupfilter function='member' level='[yr:Year:ok]' member='2018' />
+              <groupfilter function='member' level='[yr:Year:ok]' member='2019' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0vr954f0133ua61el8u241p1gs14].[yr:Year:ok]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <trendline enable-confidence-bands='false' enable-instant-analytics='true' enabled='true' exclude-color='false' exclude-intercept='false' fit='linear' />
+          </pane>
+        </panes>
+        <rows>[federated.0vr954f0133ua61el8u241p1gs14].[sum:RecreationVisits:qk]</rows>
+        <cols>[federated.0vr954f0133ua61el8u241p1gs14].[tyr:Year:qk]</cols>
+      </table>
+      <simple-id uuid='{EAB68FB7-D000-48EE-A0EF-7B275C08A20D}' />
+    </worksheet>
+    <worksheet name='Sheet 14'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='nps_cleaned_python.csv+ (Multiple Connections)' name='federated.0vr954f0133ua61el8u241p1gs14' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0vr954f0133ua61el8u241p1gs14'>
+            <column caption='Park Name' datatype='string' name='[ParkName]' role='dimension' type='nominal' />
+            <column datatype='real' name='[VisitsPreToPostPct]' role='measure' type='quantitative' />
+            <column-instance column='[VisitsPreToPostPct]' derivation='Median' name='[med:VisitsPreToPostPct:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[ParkName]' derivation='None' name='[none:ParkName:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0vr954f0133ua61el8u241p1gs14].[none:ParkName:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0vr954f0133ua61el8u241p1gs14].[med:VisitsPreToPostPct:qk]' shelf='rows' />
+          </shelf-sorts>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+          </pane>
+        </panes>
+        <rows>[federated.0vr954f0133ua61el8u241p1gs14].[none:ParkName:nk]</rows>
+        <cols>[federated.0vr954f0133ua61el8u241p1gs14].[med:VisitsPreToPostPct:qk]</cols>
+      </table>
+      <simple-id uuid='{D4BE014B-FBF6-453D-88E6-06F3DF77A901}' />
+    </worksheet>
+    <worksheet name='Top 10 Hours Post COVID'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='nps_cleaned_python.csv+ (Multiple Connections)' name='federated.0vr954f0133ua61el8u241p1gs14' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0vr954f0133ua61el8u241p1gs14'>
+            <column caption='Park Name' datatype='string' name='[ParkName]' role='dimension' type='nominal' />
+            <column aggregation='Sum' datatype='real' name='[PostPandemicHoursAvgRank]' role='dimension' type='ordinal' />
+            <column caption='Recreation Hours' datatype='integer' name='[RecreationHours]' role='measure' type='quantitative' />
+            <column-instance column='[ParkName]' derivation='None' name='[none:ParkName:nk]' pivot='key' type='nominal' />
+            <column-instance column='[PostPandemicHoursAvgRank]' derivation='None' name='[none:PostPandemicHoursAvgRank:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[RecreationHours]' derivation='Sum' name='[sum:RecreationHours:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0vr954f0133ua61el8u241p1gs14].[none:PostPandemicHoursAvgRank:ok]'>
+            <groupfilter count='10' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='SUM([RecreationHours])' function='order' user:ui-marker='order'>
+                <groupfilter function='level-members' level='[none:PostPandemicHoursAvgRank:ok]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0vr954f0133ua61el8u241p1gs14].[none:ParkName:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0vr954f0133ua61el8u241p1gs14].[sum:RecreationHours:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.0vr954f0133ua61el8u241p1gs14].[none:PostPandemicHoursAvgRank:ok]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.0vr954f0133ua61el8u241p1gs14].[none:ParkName:nk]</rows>
+        <cols>[federated.0vr954f0133ua61el8u241p1gs14].[sum:RecreationHours:qk]</cols>
+      </table>
+      <simple-id uuid='{F0B3F97C-5FB0-4C6D-992D-D641C457B0B8}' />
+    </worksheet>
+    <worksheet name='Top 10 Hours Pre COVID'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='nps_cleaned_python.csv+ (Multiple Connections)' name='federated.0vr954f0133ua61el8u241p1gs14' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0vr954f0133ua61el8u241p1gs14'>
+            <column caption='Park Name' datatype='string' name='[ParkName]' role='dimension' type='nominal' />
+            <column aggregation='Sum' datatype='real' name='[PrePandemicHoursAvgRank]' role='dimension' type='ordinal' />
+            <column caption='Recreation Hours' datatype='integer' name='[RecreationHours]' role='measure' type='quantitative' />
+            <column-instance column='[ParkName]' derivation='None' name='[none:ParkName:nk]' pivot='key' type='nominal' />
+            <column-instance column='[PrePandemicHoursAvgRank]' derivation='None' name='[none:PrePandemicHoursAvgRank:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[RecreationHours]' derivation='Sum' name='[sum:RecreationHours:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0vr954f0133ua61el8u241p1gs14].[none:PrePandemicHoursAvgRank:ok]'>
+            <groupfilter count='10' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='SUM([RecreationHours])' function='order' user:ui-marker='order'>
+                <groupfilter function='level-members' level='[none:PrePandemicHoursAvgRank:ok]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0vr954f0133ua61el8u241p1gs14].[none:ParkName:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0vr954f0133ua61el8u241p1gs14].[sum:RecreationHours:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.0vr954f0133ua61el8u241p1gs14].[none:PrePandemicHoursAvgRank:ok]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.0vr954f0133ua61el8u241p1gs14].[none:ParkName:nk]</rows>
+        <cols>[federated.0vr954f0133ua61el8u241p1gs14].[sum:RecreationHours:qk]</cols>
+      </table>
+      <simple-id uuid='{427C5730-5ABE-46CA-9A9C-9AA6304DA805}' />
+    </worksheet>
+    <worksheet name='Top 10 Rec Hrs'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='nps_cleaned_python.csv+ (Multiple Connections)' name='federated.0vr954f0133ua61el8u241p1gs14' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0vr954f0133ua61el8u241p1gs14'>
+            <column caption='Park Name' datatype='string' name='[ParkName]' role='dimension' type='nominal' />
+            <column caption='Recreation Hours' datatype='integer' name='[RecreationHours]' role='measure' type='quantitative' />
+            <column caption='Recreation Visits' datatype='integer' name='[RecreationVisits]' role='measure' type='quantitative' />
+            <column datatype='date' default-format='*yyyy' name='[Year]' role='dimension' type='quantitative' />
+            <column-instance column='[ParkName]' derivation='None' name='[none:ParkName:nk]' pivot='key' type='nominal' />
+            <column-instance column='[RecreationHours]' derivation='Sum' name='[sum:RecreationHours:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Year]' derivation='Year-Trunc' name='[tyr:Year:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0vr954f0133ua61el8u241p1gs14].[none:ParkName:nk]'>
+            <groupfilter count='10' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='SUM([RecreationVisits])' function='order' user:ui-marker='order'>
+                <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Acadia NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Arches NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Badlands NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Big Bend NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Biscayne NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Black Canyon of the Gunnison NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Bryce Canyon NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Canyonlands NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Capitol Reef NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Carlsbad Caverns NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Channel Islands NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Chiricahua NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Congaree NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Crater Lake NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Cuyahoga Valley NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Death Valley NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Denali NP &amp; PRES&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Dry Tortugas NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Everglades NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Gates of the Arctic NP &amp; PRES&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Gateway Arch NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Glacier Bay NP &amp; PRES&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Glacier NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Grand Canyon NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Grand Teton NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Great Basin NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Great Sand Dunes NP &amp; PRES&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Great Smoky Mountains NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Guadalupe Mountains NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Haleakala NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Hawaii Volcanoes NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Hot Springs NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Indiana Dunes NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Isle Royale NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Joshua Tree NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Katmai NP &amp; PRES&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Kenai Fjords NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Kings Canyon NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Kobuk Valley NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Lake Clark NP &amp; PRES&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Lassen Volcanic NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Mammoth Cave NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Mesa Verde NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Mount Rainier NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;National Park of American Samoa&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;New River Gorge NP &amp; PRES&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;North Cascades NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Olympic NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Petrified Forest NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Pinnacles NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Redwood NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Rocky Mountain NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Saguaro NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Sequoia NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Shenandoah NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Theodore Roosevelt NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Virgin Islands NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Voyageurs NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;White Sands NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Wind Cave NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Wrangell-St. Elias NP &amp; PRES&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Yellowstone NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Yosemite NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Zion NP&quot;' />
+                </groupfilter>
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0vr954f0133ua61el8u241p1gs14].[none:ParkName:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <color column='[federated.0vr954f0133ua61el8u241p1gs14].[none:ParkName:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0vr954f0133ua61el8u241p1gs14].[sum:RecreationHours:qk]</rows>
+        <cols>[federated.0vr954f0133ua61el8u241p1gs14].[tyr:Year:qk]</cols>
+      </table>
+      <simple-id uuid='{3BB264EB-82BD-464C-B55D-8E807D3AFDA7}' />
+    </worksheet>
+    <worksheet name='Top 10 Rec Visits'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='nps_cleaned_python.csv+ (Multiple Connections)' name='federated.0vr954f0133ua61el8u241p1gs14' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0vr954f0133ua61el8u241p1gs14'>
+            <column caption='Park Name' datatype='string' name='[ParkName]' role='dimension' type='nominal' />
+            <column caption='Recreation Visits' datatype='integer' name='[RecreationVisits]' role='measure' type='quantitative' />
+            <column datatype='date' default-format='*yyyy' name='[Year]' role='dimension' type='quantitative' />
+            <column-instance column='[ParkName]' derivation='None' name='[none:ParkName:nk]' pivot='key' type='nominal' />
+            <column-instance column='[RecreationVisits]' derivation='Sum' name='[sum:RecreationVisits:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Year]' derivation='Year-Trunc' name='[tyr:Year:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0vr954f0133ua61el8u241p1gs14].[none:ParkName:nk]'>
+            <groupfilter count='30' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='SUM([RecreationVisits])' function='order' user:ui-marker='order'>
+                <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Acadia NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Arches NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Badlands NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Big Bend NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Biscayne NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Black Canyon of the Gunnison NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Bryce Canyon NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Canyonlands NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Capitol Reef NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Carlsbad Caverns NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Channel Islands NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Chiricahua NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Congaree NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Crater Lake NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Cuyahoga Valley NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Death Valley NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Denali NP &amp; PRES&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Dry Tortugas NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Everglades NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Gates of the Arctic NP &amp; PRES&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Gateway Arch NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Glacier Bay NP &amp; PRES&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Glacier NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Grand Canyon NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Grand Teton NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Great Basin NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Great Sand Dunes NP &amp; PRES&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Great Smoky Mountains NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Guadalupe Mountains NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Haleakala NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Hawaii Volcanoes NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Hot Springs NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Indiana Dunes NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Isle Royale NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Joshua Tree NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Katmai NP &amp; PRES&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Kenai Fjords NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Kings Canyon NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Kobuk Valley NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Lake Clark NP &amp; PRES&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Lassen Volcanic NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Mammoth Cave NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Mesa Verde NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Mount Rainier NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;National Park of American Samoa&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;New River Gorge NP &amp; PRES&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;North Cascades NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Olympic NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Petrified Forest NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Pinnacles NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Redwood NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Rocky Mountain NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Saguaro NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Sequoia NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Shenandoah NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Theodore Roosevelt NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Virgin Islands NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Voyageurs NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;White Sands NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Wind Cave NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Wrangell-St. Elias NP &amp; PRES&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Yellowstone NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Yosemite NP&quot;' />
+                  <groupfilter function='member' level='[none:ParkName:nk]' member='&quot;Zion NP&quot;' />
+                </groupfilter>
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0vr954f0133ua61el8u241p1gs14].[none:ParkName:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <color column='[federated.0vr954f0133ua61el8u241p1gs14].[none:ParkName:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0vr954f0133ua61el8u241p1gs14].[sum:RecreationVisits:qk]</rows>
+        <cols>[federated.0vr954f0133ua61el8u241p1gs14].[tyr:Year:qk]</cols>
+      </table>
+      <simple-id uuid='{50106002-75C7-4783-8BCE-D9D9E296623A}' />
+    </worksheet>
+    <worksheet name='Top 10 Visits Post COVID'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='nps_cleaned_python.csv+ (Multiple Connections)' name='federated.0vr954f0133ua61el8u241p1gs14' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0vr954f0133ua61el8u241p1gs14'>
+            <column caption='Park Name' datatype='string' name='[ParkName]' role='dimension' type='nominal' />
+            <column aggregation='Sum' datatype='real' name='[PostPandemicVisitsAvgRank]' role='dimension' type='ordinal' />
+            <column caption='Recreation Visits' datatype='integer' name='[RecreationVisits]' role='measure' type='quantitative' />
+            <column-instance column='[ParkName]' derivation='None' name='[none:ParkName:nk]' pivot='key' type='nominal' />
+            <column-instance column='[PostPandemicVisitsAvgRank]' derivation='None' name='[none:PostPandemicVisitsAvgRank:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[RecreationVisits]' derivation='Sum' name='[sum:RecreationVisits:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0vr954f0133ua61el8u241p1gs14].[none:PostPandemicVisitsAvgRank:ok]'>
+            <groupfilter count='10' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='SUM([RecreationVisits])' function='order' user:ui-marker='order'>
+                <groupfilter function='level-members' level='[none:PostPandemicVisitsAvgRank:ok]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0vr954f0133ua61el8u241p1gs14].[none:ParkName:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0vr954f0133ua61el8u241p1gs14].[sum:RecreationVisits:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.0vr954f0133ua61el8u241p1gs14].[none:PostPandemicVisitsAvgRank:ok]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.0vr954f0133ua61el8u241p1gs14].[none:ParkName:nk]</rows>
+        <cols>[federated.0vr954f0133ua61el8u241p1gs14].[sum:RecreationVisits:qk]</cols>
+      </table>
+      <simple-id uuid='{DC5BF5C3-2478-4A96-9C5C-83AF70CCBE4A}' />
+    </worksheet>
+    <worksheet name='Top 10 Visits Pre COVID'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='nps_cleaned_python.csv+ (Multiple Connections)' name='federated.0vr954f0133ua61el8u241p1gs14' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0vr954f0133ua61el8u241p1gs14'>
+            <column caption='Park Name' datatype='string' name='[ParkName]' role='dimension' type='nominal' />
+            <column aggregation='Sum' datatype='real' name='[PrePandemicVisitsAvgRank]' role='dimension' type='ordinal' />
+            <column caption='Recreation Visits' datatype='integer' name='[RecreationVisits]' role='measure' type='quantitative' />
+            <column-instance column='[ParkName]' derivation='None' name='[none:ParkName:nk]' pivot='key' type='nominal' />
+            <column-instance column='[PrePandemicVisitsAvgRank]' derivation='None' name='[none:PrePandemicVisitsAvgRank:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[RecreationVisits]' derivation='Sum' name='[sum:RecreationVisits:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0vr954f0133ua61el8u241p1gs14].[none:PrePandemicVisitsAvgRank:ok]'>
+            <groupfilter count='10' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='SUM([RecreationVisits])' function='order' user:ui-marker='order'>
+                <groupfilter function='level-members' level='[none:PrePandemicVisitsAvgRank:ok]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0vr954f0133ua61el8u241p1gs14].[none:ParkName:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0vr954f0133ua61el8u241p1gs14].[sum:RecreationVisits:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.0vr954f0133ua61el8u241p1gs14].[none:PrePandemicVisitsAvgRank:ok]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.0vr954f0133ua61el8u241p1gs14].[none:ParkName:nk]</rows>
+        <cols>[federated.0vr954f0133ua61el8u241p1gs14].[sum:RecreationVisits:qk]</cols>
+      </table>
+      <simple-id uuid='{DD8140CE-17B5-42D6-B473-0361B6D4A789}' />
+    </worksheet>
+  </worksheets>
+  <windows source-height='30'>
+    <window class='worksheet' name='Map'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{4A0860EB-968E-4948-B026-2E4095DCD1B7}' />
+    </window>
+    <window class='worksheet' name='Line Rec Hrs'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{95433B6D-F8E7-45CE-9160-1B97B9FC6153}' />
+    </window>
+    <window class='worksheet' name='Line Rec Visits'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{0E115777-3642-4B52-9A88-E1E091582F78}' />
+    </window>
+    <window class='worksheet' name='Pre-COVID Rec Hrs'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{5C8E29E9-7CF3-4BA2-BDA2-5893AE729313}' />
+    </window>
+    <window class='worksheet' name='Pre-COVID Rec Visits'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{2D172107-289C-44C6-8932-F7A052468F6E}' />
+    </window>
+    <window class='worksheet' name='Post-COVID Rec Hrs'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{77777852-0465-428F-A7A2-BA49CAE00A7E}' />
+    </window>
+    <window class='worksheet' name='Post-COVID Rec Visits'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{5893668F-9323-4EF1-B3F3-19A0AF324121}' />
+    </window>
+    <window class='worksheet' name='Top 10 Rec Visits'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0vr954f0133ua61el8u241p1gs14].[none:ParkName:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{D1C9C6E2-A3DB-4C13-902C-737B90DDF252}' />
+    </window>
+    <window class='worksheet' name='Top 10 Rec Hrs'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0vr954f0133ua61el8u241p1gs14].[none:ParkName:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{8A8014AF-7379-45F6-AF02-92E6D9169F07}' />
+    </window>
+    <window class='worksheet' name='Top 10 Visits Pre COVID'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{277F26E0-3851-43CA-9F7A-059208A7F1EE}' />
+    </window>
+    <window class='worksheet' name='Top 10 Visits Post COVID'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{67DA448B-E1E4-4937-8B5E-153E7A291216}' />
+    </window>
+    <window class='worksheet' name='Top 10 Hours Pre COVID'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{EC9D79BF-A39C-4282-B11D-A595C655E2B1}' />
+    </window>
+    <window class='worksheet' name='Top 10 Hours Post COVID'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{ED450DC3-7E1B-432A-9606-1072D0F13E13}' />
+    </window>
+    <window class='worksheet' maximized='true' name='Sheet 14'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{4DF02354-5071-4CA0-90EC-D5EAB00B5025}' />
+    </window>
+  </windows>
+</workbook>
