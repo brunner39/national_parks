@@ -1,37 +1,72 @@
-# national\_parks
+# **Executive Summary** 
+
+# This project will explore visitation trends and tourist behavior to US National Parks from 2015-2025. The analysis will examine recreational visits, recreational hours, and shifts in park popularity before and after the COVID-19 pandemic. A seasonal and geospatial analysis will identify how visitation patterns vary across geographic regions and whether these preferences changed after the pandemic. 
+
+# 
+
+# **Motivation**
+
+# &#x20;
+
+# National parks across the globe help preserve some of the most unique places on the planet, and they should be treated respectfully. The US is no exception as its home to a wide range of geographically diverse parks. 
+
+# 
 
 
 
+# **Data Question** 
+
+# Did the COVID-19 pandemic fundamentally change how, when, and where tourists visit US National Parks? 
+
+# &#x20;
 
 
 
+# **Minimum Viable Product (MVP)** 
 
-#### Research questions below:
+# Three Tableau dashboards. 
 
+1. # Overall Pandemic Impact 
+2. # Changing Visitor Behavior \& Geographic Trends 
+3. # Shifts in Park Popularity 
 
-
-1. How did the COVID-19 pandemic influence visitation trends across U.S. national parks?
-
-   * How have Recreation Hours and Recreation Visits trended pre \& post COVID?
-
-     * Besides 2015, Rec Hours Post-COVID are lower than every single year Pre-COVID. On the other hand, Post-COVID Rec Visits are higher every single year than Pre-COVID with the exception of 2022. 
-     * COVID-19 stunted the upward trend of Recreational Hours \& Visits of US National Parks
-
-       * Pre-COVID, Recreational Visits were trending up slightly faster than Hours.
-       * Post-COVID, Rec Visits remain trending up higher than Hours. Rec Hours has shown virtually zero growth Post-COVID.
-   * Have any parks not returned to pre-pandemic Recreational Visit levels? Recreational Hours?
-
-     * 24 parks have lower visits post-COVID than pre. 40 are higher
-   1. ~~How do the visitation statistics compare to what would have been expected based on pre-pandemic trends?~~
-2. Are visitors spending less time in national parks than before the pandemic?
-3. How do these patterns vary across geographic regions and seasons, and did COVID-19 affect these preferences?
-
-   * Which regions attract the most visitors during each season?
-   * Which seasons are most popular depending on the region?
-
-4\. Are less popular national parks gaining a greater share of overall visitation, or is tourism becoming increasingly concentrated among historically popular destinations?
-
-   * Did COVID-19 coincide with increased visitation to less crowded destinations?
+# 
 
 
+
+# **Schedule (through <date of demo day>)** 
+
+# Get the Data (finish date) 
+
+# Clean \& Explore the Data (finish date) 
+
+# Create Presentation of your Analysis (finish date) 
+
+# Should be a presentation, but could include a Jupyter Notebook or dashboard in Excel, Tableau, or PowerBI 
+
+# Internal demos (<date of internal demos) 
+
+# Demo Day!! (<date of demo day>) 
+
+# 
+
+
+
+# **Data Sources** 
+
+# Stats Report Viewer 
+
+# NPS Visitor Use Statistics Definitions - Social Science (U.S. National Park Service) 
+
+# NPS Datastore - Administrative Boundaries of National Park System Units - National Geospatial Data Asset (NGDA) NPS National Parks Dataset 
+
+# 
+
+
+
+# **Known Issues and Challenges** 
+
+# Properly executed seasonal geospatial analysis 
+
+# Requires more Tableau knowledge 
 
